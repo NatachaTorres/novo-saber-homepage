@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novo Saber</title>
+
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+    
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+  <!-- css -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+  <!-- javascript -->
+  <script defer src="./app.js"></script>
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">
+        <img src="img/logo-novo-saber.svg" alt="Logo da empresa" />
+      </a>
+      <button class="hamburger" aria-label="Abrir menu"></button>
+      <ul class="nav-list">
+        <li><a href="#aboutus">Sobre</a></li>
+        <li><a href="#ensino">Segmento</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#contato">Contato</a></li>        
+      </ul>
+      <div class="btn-matricula">
+        <a href="#">
+            <button>Matricule-se</button>
+        </a>
+      </div><!-- btn-matricula -->
+    </nav> 
+  </header>
+  
+  
+  <main>
+    <!-- section hero -->
+    <section class="hero">
+      <div class="swiper">
+        <div class="swiper-wrapper">          
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+            <div class="hero__text">            
+              <h3>Bem Vindo</h3>
+              <h1 class="hero__title">FOCO NOS <br> RESULTADOS</h1>
+              <p class="hero__description">Nosso objetivo é fazer com que a <br> educação funcione para todos</p>
+              <div class="hero__buttons">
+                <a href="#aboutus">Conheça mais</a>
+              </div>
+            </div>
+            <div class="hero__image2">
+              <img class="hero__image2" src="./img//jovem-de-laranja.svg" alt="Aluna feliz com roupa laranja">
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="swiper-slide">
+            <div class="hero__text">
+              <h1 class="hero_matriculas">MATRÍCULAS</h1>
+              <p class="hero__subtitle">VOCÊ, PREPARADO PARA <br> SEU FUTURO</p>
+              <p class="hero__description hero__message">O colégio que prepara você!</p>
+              <div class="hero__buttons hero__buttons--center">
+                <a href="#aboutus">Conheça mais</a>
+              </div>
+            </div>
+            <div class="hero__image2">
+              <img class="hero__image2" src="./img/Education.svg" alt="Aluno estudando">
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="swiper-slide">
+            <div class="hero__text">
+              <h1 class="hero__title">A MELHOR <br> OPORTUNIDADE <br> PARA SEU FILHO </h1>
+              <p class="hero__description">Nosso objetivo é fazer com que a <br> educação funcione para todos</p>
+              <div class="hero__buttons">
+                <a href="#aboutus">Sobre nós</a>
+                <a class="teste-a" href="#contato">Contato</a>
+              </div>
+            </div>
+            <div class="">
+              <img class="" src="./img/AlunaFeliz.svg" alt="Aluna feliz">
+            </div>
+          </div>
+        </div>
+
+        <!-- Botões e paginação -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>        
+      </div>
+    </section> <!--section hero -->
+
+    <!-- sectio ensino -->
+    <section class="ensino" id="ensino">
+      <div class="interface">
+          <div class="modality__text">            
+            <h3>ENSINOS</h3>
+            <h1 class="modalidades__description">Inspire-se, aprenda e <br>
+              cresça com <span>NOSSOS ENSINOS</span></h1>
+          </div>
+      </div>
+    </section>
+
+   <!-- section modalidades -->
+    <section class="modality-section">
+      <div class="modality-background"></div>
+
+      <div class="modality-cards">
+        <div class="card">
+          <img src="img/grupo-de-estudantes.jpg" alt="Educação Infantil">
+          <h3>Educação Infantil</h3>
+          <p>A educação infantil é o processo de aprendizagem e desenvolvimento voltado para crianças pequenas.</p>
+          <div class="hero__buttons">
+            <a href="#">CONHECER</a>
+          </div>
+          
+        </div>
+
+        <div class="card">
+          <img src="img/grupo-de-estudantes.jpg" alt="Educação Infantil">
+          <h3>Ensino Fundamental</h3>
+          <p>O ensino fundamental forma a base do conhecimento com foco no desenvolvimento social e acadêmico.</p>
+          <div class="hero__buttons">
+            <a href="#">CONHECER</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="img/grupo-de-estudantes.jpg" alt="Educação Infantil">
+          <h3>Período Integral</h3>
+          <p>O período integral proporciona mais tempo para atividades pedagógicas, culturais e de lazer.</p>
+          <div class="hero__buttons">
+            <a href="#">CONHECER</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="aboutus" id="aboutus">
+      <div class="interface">
+        <div class="flex">
+          <div class="img-sobre">
+            <img class="hero__image2" src="img/grupo-de-estudantes-grandes.png" alt="">
+          </div><!--img-sobre-->
+
+          <div class="txt-sobre">
+            <h2>MUITO PRAZER, <span class="cor">ESCOLA NOVO SABER.</span></h2>
+            <p>Fundada com o propósito de transformar vidas por meio da educação, 
+              a Escola Novo Saber oferece ensino de qualidade da Educação 
+              Infantil ao Ensino Médio. Nosso compromisso é formar cidadãos críticos, 
+              éticos e preparados para os desafios do futuro, valorizando o acolhimento, 
+              a inovação e o desenvolvimento integral de cada aluno.
+              Com uma equipe pedagógica experiente, ambientes modernos 
+              e projetos que integram tecnologia, criatividade e valores humanos, 
+              promovemos uma jornada de aprendizado significativa, respeitando o ritmo e 
+              as potencialidades de cada etapa escolar. 
+            </p>
+
+            <div class="hero__buttons">
+                <a href="#contato">Contato</a>
+            </div>
+          </div><!--txt-sobre-->
+        </div><!--flex-->
+      </div><!--interface-->
+    </section><!--sobre-->
+
+    <!-- Section Diferenciais -->
+    <section class="diferenciais-section">
+      <h2><small>DIFERENCIAIS</small><br>Uma educação que <span class="texto-destaque">Vai além</span></h2>
+
+      <div class="swiper diferenciais-swiper">
+        <div class="swiper-wrapper" id="diferenciais-wrapper">
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- Section Contato -->
+    <section class="contato" id="contato">
+      <div class="contato__text">
+        <h2 class="contato__title">FALE COM NOSSA <br>EQUIPE </h2>
+        <p class="contato__description">Nosso objetivo é fazer com que a <br> educação funcione para todos</p>
+      </div>
+
+      <div class="interface">
+
+        <div class="mb-3">
+          <label for="exampleFormControlInput1" class="form-label">Email</label>
+          <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="nome@exemplo.com">
+        </div>
+
+        <div class="mb-3">
+          <label for="exampleFormControlTextarea1" class="form-label">Mensagem</label>
+          <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Adicione aqui a seus mensagem"></textarea>
+        </div>
+
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="exampleCheck1">
+          <label class="form-check-label" for="exampleCheck1">Aceito receber mensagens por Email</label>
+        </div>
+
+        <div class="hero__buttons center">
+            <a href="#aboutus">Conheça mais</a>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <h3><i class="bi bi-brightness-high-fill"></i>NOVO SABER</h3>
+        <p>Fundada com o propósito de transformar vidas por meio da educação.</p>
+        <p>© Luvena desde 2025</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>EMPRESA</h4>
+        <ul>
+          <li>Donec dignissim</li>
+          <li>Curabitur egestas</li>
+          <li>Nam posuere</li>
+          <li>Aenean facilisis</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>SERVIÇOS</h4>
+        <ul>
+          <li>Cras convallis</li>
+          <li>Vestibulum faucibus</li>
+          <li>Quisque lacinia purus</li>
+          <li>Aliquam nec ex</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>CONTATO</h4>
+        <ul>
+          <li>Suspendisse porttitor</li>
+          <li>Nam posuere</li>
+          <li>Curabitur egestas</li>
+        </ul>
+        <div class="footer-social">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+        </div>       
+      </div>
+    </div>
+  </footer>
+  
+  <a href="https://wa.me/5599999999999" class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+</body>
+</html>
